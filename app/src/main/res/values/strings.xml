@@ -1,0 +1,99 @@
+<resources>
+    <string name="app_name">CodeAlpha Apps</string>
+    <string name="home_title">CodeAlpha Internship</string>
+    <string name="home_subtitle">App Development Projects</string>
+    <string name="open_flashcards">Flashcard Quiz</string>
+    <string name="open_quotes">Quote Generator</string>
+    <string name="open_fitness">Fitness Tracker</string>
+    <string name="open_language">Language Learning</string>
+    <string name="flashcard_desc">Study with flip cards — add, edit, and navigate</string>
+    <string name="quote_desc">Discover inspiring quotes with one tap</string>
+    <string name="fitness_desc">Log workouts and track daily progress</string>
+    <string name="language_desc">Learn vocabulary, grammar, and phrases with quizzes</string>
+
+    <!-- Flashcard -->
+    <string name="flashcard_title">Flashcard Quiz</string>
+    <string name="show_answer">Show Answer</string>
+    <string name="hide_answer">Hide Answer</string>
+    <string name="previous">Previous</string>
+    <string name="next">Next</string>
+    <string name="manage_cards">Manage Cards</string>
+    <string name="add_card">Add Card</string>
+    <string name="edit_card">Edit Card</string>
+    <string name="delete_card">Delete Card</string>
+    <string name="question_hint">Enter question</string>
+    <string name="answer_hint">Enter answer</string>
+    <string name="card_counter">Card %1$d of %2$d</string>
+    <string name="no_cards">No flashcards yet. Tap Manage Cards to add some.</string>
+    <string name="card_added">Flashcard added</string>
+    <string name="card_updated">Flashcard updated</string>
+    <string name="card_deleted">Flashcard deleted</string>
+    <string name="fill_both_fields">Please fill in both question and answer</string>
+    <string name="delete_confirm">Delete this flashcard?</string>
+    <string name="cancel">Cancel</string>
+    <string name="save">Save</string>
+    <string name="delete">Delete</string>
+
+    <!-- Quote -->
+    <string name="quote_title">Random Quote Generator</string>
+    <string name="new_quote">New Quote</string>
+    <string name="quote_author_format">— %1$s</string>
+
+    <!-- Fitness -->
+    <string name="fitness_title">Fitness Tracker</string>
+    <string name="today_summary">Today\'s Summary</string>
+    <string name="weekly_progress">Weekly Progress</string>
+    <string name="log_activity">Log Activity</string>
+    <string name="steps">Steps</string>
+    <string name="calories">Calories Burned</string>
+    <string name="workout_time">Workout Time</string>
+    <string name="activity_type">Activity Type</string>
+    <string name="duration_minutes">Duration (minutes)</string>
+    <string name="calories_burned">Calories Burned</string>
+    <string name="steps_count">Steps</string>
+    <string name="log_saved">Activity logged successfully</string>
+    <string name="enter_valid_data">Please enter valid numbers</string>
+    <string name="minutes_format">%1$d min</string>
+    <string name="steps_format">%1$d / 10,000</string>
+    <string name="calories_format">%1$d / 500 kcal</string>
+    <string name="workout_format">%1$d / 60 min</string>
+    <string name="goal_steps">10,000 steps</string>
+    <string name="goal_calories">500 kcal</string>
+    <string name="goal_workout">60 min workout</string>
+
+    <!-- Language Learning -->
+    <string name="language_title">Language Learning</string>
+    <string name="select_language">Select Language</string>
+    <string name="categories">Categories</string>
+    <string name="vocabulary">Vocabulary</string>
+    <string name="grammar">Grammar</string>
+    <string name="phrases">Phrases</string>
+    <string name="learn_mode">Learn</string>
+    <string name="quiz_mode">Quiz</string>
+    <string name="daily_lesson">Daily Lesson</string>
+    <string name="show_translation">Show Translation</string>
+    <string name="hide_translation">Hide Translation</string>
+    <string name="translation">Translation</string>
+    <string name="pronunciation_format">[%1$s]</string>
+    <string name="word_counter">Word %1$d of %2$d</string>
+    <string name="play_pronunciation">Play pronunciation</string>
+    <string name="no_words">No words in this category</string>
+    <string name="quiz_question_label">What is the correct translation?</string>
+    <string name="quiz_question_format">What does \"%1$s\" mean?</string>
+    <string name="submit_answer">Submit Answer</string>
+    <string name="next_question">Next Question</string>
+    <string name="select_answer">Please select an answer</string>
+    <string name="correct_answer">Correct!</string>
+    <string name="wrong_answer">Wrong. Answer: %1$s</string>
+    <string name="quiz_complete">Quiz Complete!</string>
+    <string name="quiz_result_format">You scored %1$d out of %2$d</string>
+    <string name="quiz_score_format">Score: %1$d / %2$d</string>
+    <string name="try_again">Try Again</string>
+    <string name="back_to_learn">Back to Learn</string>
+    <string name="not_enough_words">Need at least 4 words for a quiz</string>
+    <string name="your_progress">Your Progress</string>
+    <string name="progress_words">%1$d words available in %2$s</string>
+    <string name="progress_best_quiz">Best %3$s quiz: %1$d / %2$d</string>
+    <string name="progress_no_quiz">No quiz taken yet in %1$s</string>
+    <string name="progress_attempts">Total quiz attempts: %1$d</string>
+</resources>
